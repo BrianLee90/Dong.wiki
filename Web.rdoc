@@ -8,3 +8,15 @@
      package.json 에 기록함 : 어떤 라이브러리 설치했는지 기록
      entry point 에 server.js 만 잘치면됨.
      npm으로 설치안될 시 , yarn 사용
+
+  2. 서버 재실행 자동화 해주는 거 
+   npm install -g nodemon
+
+   3. -g : 모든 폴더에서 이용 가능하게 
+
+   4. node index.js -> node server.js
+
+   5. 
+   app.get('/', function(req, res) {
+     res.sendFile(__dirname + '/index.html')
+   });
