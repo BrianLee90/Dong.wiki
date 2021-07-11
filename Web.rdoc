@@ -22,3 +22,6 @@
    app.get('/', function(req, res) {
      res.sendFile(__dirname + '/index.html')
    });
+
+   6.html/css 디자인
+     - bootstrap 사용
