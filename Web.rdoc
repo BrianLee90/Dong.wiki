@@ -11,6 +11,8 @@
 
   2. 서버 재실행 자동화 해주는 거 
    npm install -g nodemon
+    -> 보안오류 뜨면 powershell 관리자권한 실행 , executionpolicy 입력
+       set-executionpolicy unrestricted , y
 
    3. -g : 모든 폴더에서 이용 가능하게 
 
